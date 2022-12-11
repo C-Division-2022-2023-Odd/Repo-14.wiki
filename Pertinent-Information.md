@@ -2,6 +2,5 @@
 
 
 
-|Sl.No||Idea||Link||Mechanism||Team Member|
-|-----||----||---------------||-----------|
-1
+| Sl.No | Idea | Link | Mechanism |Team Member|
+|-----|----|---------------|-----------|
