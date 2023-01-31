@@ -1,6 +1,6 @@
 # **_Bill of Materials:_**
 
-## ELECTRICAL COMPONENTS
+### ELECTRICAL COMPONENTS
 
 |Sl No|Part Name|Materials with which the part is made up|Description about the part|Quantity Required|Fabrication (if needed)|
 |---|--------|---------|--------|------|-----|
@@ -14,7 +14,7 @@
 |8|Piezoes|-----------|---------|1|---|
 |9|LEDs|---------|Lamp Type|8|---|
 
-## NON-ELECTRICAL COMPONENTS
+### NON-ELECTRICAL COMPONENTS
 
 |Sl No|Part Name|Materials with which the part is made up|Description about the part|Quantity Required|Fabrication (if needed)|
 |---|--------|---------|--------|------|-----|
