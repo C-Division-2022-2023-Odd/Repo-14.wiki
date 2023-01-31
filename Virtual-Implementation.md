@@ -1,4 +1,4 @@
-### **Bill of Materials**
+### **_Bill of Materials_**
 
 ELECTRICAL COMPONENTS
 
@@ -28,3 +28,7 @@ NON-ELECTRICAL COMPONENTS
 |8|Glue|-----------|---------|2|---|
 |9|Paint|---------|Any|500 ml|---|
 |9|Sound Net|---------| 30*20 *7 cm  |1|---|
+
+# **_Circuit Diagram:_**
+
+![WhatsApp Image 2023-01-31 at 21 20 13](https://user-images.githubusercontent.com/119618935/215818169-2105af69-7a3a-464d-9fbf-150050809904.jpg)
