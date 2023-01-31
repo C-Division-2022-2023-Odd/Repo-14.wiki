@@ -16,8 +16,8 @@ NON-ELECTRICAL COMPONENTS
 
 |Sl No|Part Name|Materials with which the part is made up|Description about the part|Quantity Required|Fabrication (if needed)|
 |---|--------|---------|--------|------|-----|
-|1|Box|Wood|30*20*7 cm|1|---|
-|2|Sheet|Foam|8*8*0.5 cm|4|---|
+|1|Box|Wood|30*20 *7 cm|1|---|
+|2|Sheet|Foam|8*8 *0.5 cm|4|---|
 |3|Drum Sticks|-----|30cm|4|---|
 |4|Tape|-----|-----|2|---|
 |5|Rods|Metal|8*20 cm|6|---|
