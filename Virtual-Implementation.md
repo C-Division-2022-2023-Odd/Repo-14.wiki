@@ -29,12 +29,22 @@
 |9|Paint|---------|Any|500 ml|---|
 |9|Sound Net|---------| 30*20 *7 cm  |1|---|
 
+
 # **_Circuit Diagram:_**
 
 ![WhatsApp Image 2023-01-31 at 21 20 13](https://user-images.githubusercontent.com/119618935/215818169-2105af69-7a3a-464d-9fbf-150050809904.jpg)
+
 
 # **_Flowchart:_**
 
 ![Start (3)](https://user-images.githubusercontent.com/119618935/215833556-b0304a37-1274-409a-b228-4f92146ff701.jpg)
 
 
+# **_3D Modelling:_**
+
+|Sl.No.| Name| Part| Part Name|
+|----|------------------------|------------------|------------------|
+|1|Mithun Yadav| Circuits||
+|2|Vaibhav|||
+|3|Goli Bam| Drum sticks and Servo Motors||
+|4|Kamlaksh Desai|||
