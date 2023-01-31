@@ -37,5 +37,3 @@
 
 ![Start (1)](https://user-images.githubusercontent.com/119618935/215832461-0f2dba6c-cd83-4c49-ac03-ccfd2090f840.jpg)
 
-![Start (3)](https://user-images.githubusercontent.com/119618935/215833004-ad5adee5-8a73-4854-943a-847ce05562bf.jpg)
-
