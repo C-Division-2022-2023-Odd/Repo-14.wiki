@@ -32,3 +32,7 @@
 # **_Circuit Diagram:_**
 
 ![WhatsApp Image 2023-01-31 at 21 20 13](https://user-images.githubusercontent.com/119618935/215818169-2105af69-7a3a-464d-9fbf-150050809904.jpg)
+
+# **_Flowchart:_**
+
+https://www.canva.com/design/DAFZQKrfRos/b9pL_7ULD0TL5L6Gejdxjg/edit?utm_content=DAFZQKrfRos&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
