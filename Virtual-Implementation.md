@@ -39,12 +39,3 @@
 
 ![Start (3)](https://user-images.githubusercontent.com/119618935/215833556-b0304a37-1274-409a-b228-4f92146ff701.jpg)
 
-
-# **_3D Modelling:_**
-
-|Sl.No.| Name| Part Name| Part|
-|----|------------------------|------------------|------------------|
-|1|Mithun Yadav| Circuits||
-|2|Vaibhav|||
-|3|Goli Bam| Drum sticks and Servo Motors||
-|4|Kamlaksh Desai|||
