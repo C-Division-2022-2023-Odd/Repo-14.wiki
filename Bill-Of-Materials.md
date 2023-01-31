@@ -25,4 +25,4 @@ NON-ELECTRICAL COMPONENTS
 |7|Screw|Metal|High Load Carrying Capacity|10|---|
 |8|Glue|-----------|---------|2|---|
 |9|Paint|---------|Any|500 ml|---|
-|9|Sound Net|---------| 30*20*7 mm |1|---|
+|9|Sound Net|---------| 45*18  |1|---|
