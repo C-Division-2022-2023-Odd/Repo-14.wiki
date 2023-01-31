@@ -8,6 +8,6 @@ ELECTRICAL COMPONENTS
 |4|Speaker|-----|Arduino Bug|1|---|
 |5|Servo Motor|------|SG 90 Pro|4|---|
 |6|Transistor|---------|---------|4|---|
-|7|Bread Board|Quartz Crystal|Diameter = 2cm|5|---|
+|7|Bread Board|--------|Diameter = 2cm|5|---|
 |8|Piezoes|-----------|---------|1|---|
 |9|LEDs|---------|Lamp Type|8|---|
