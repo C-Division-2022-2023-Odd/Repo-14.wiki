@@ -1,4 +1,4 @@
-### **_Bill of Materials_**
+# **_Bill of Materials:_**
 
 ELECTRICAL COMPONENTS
 
