@@ -42,7 +42,7 @@
 
 # **_3D Modelling:_**
 
-|Sl.No.| Name| Part| Part Name|
+|Sl.No.| Name| Part Name| Part|
 |----|------------------------|------------------|------------------|
 |1|Mithun Yadav| Circuits||
 |2|Vaibhav|||
