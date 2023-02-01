@@ -45,5 +45,5 @@
 |---|----------------------|--------------------------------------|-----------------------------|
 |1| Mithun Yadav |![WhatsApp Image 2023-02-01 at 21 46 04](https://user-images.githubusercontent.com/119618935/216116731-bd72c4cc-a9de-4c35-836a-751489677c89.jpg)| Circuits |
 |2| Kamlaksh Desai |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216116811-e4da9c81-2882-4104-b2b0-ae3a12750ec0.jpg)| Assembly |
-|3| Goli Bam |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216117001-7aa1ea25-d7fc-423c-8b18-0572efab6f9c.jpg)| Servo motor and drum sticks |
+|3| Goli Bam |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216117001-7aa1ea25-d7fc-423c-8b18-0572efab6f9c.jpg)| Drum sticks |
 |4| Vaibhav |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216116901-10adc01a-88d0-4896-86a6-ce84c79bc66a.jpg)| Box |
