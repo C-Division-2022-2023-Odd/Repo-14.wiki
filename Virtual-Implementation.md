@@ -48,6 +48,9 @@
 # **_Circuit Diagram:_**
 
 ![WhatsApp Image 2023-01-31 at 21 20 13](https://user-images.githubusercontent.com/119618935/215818169-2105af69-7a3a-464d-9fbf-150050809904.jpg)
+![WhatsApp Image 2023-02-02 at 1 26 42 PM](https://user-images.githubusercontent.com/119550033/216266691-e9fe7f9f-eec5-4f18-bdd4-ad9b87af4404.jpeg)
+![WhatsApp Image 2023-02-02 at 1 26 41 PM](https://user-images.githubusercontent.com/119550033/216266839-ade47428-eac3-4ab3-b33f-4238cf5211f3.jpeg)
+
 
 
 # **_Flowchart:_**
@@ -55,6 +58,8 @@
 ![Start (3)](https://user-images.githubusercontent.com/119618935/215833556-b0304a37-1274-409a-b228-4f92146ff701.jpg)
 ![Servo Flowchart](https://user-images.githubusercontent.com/119550033/216262053-143eb346-4726-4dfe-9f7b-22c5d3c2ef08.png)
 ![Piezoe Flowchart](https://user-images.githubusercontent.com/119550033/216263145-a07912fa-78a0-4c73-935e-efcfcde43e54.png)
+![WhatsApp Image 2023-02-02 at 1 26 44 PM](https://user-images.githubusercontent.com/119550033/216266917-78d10ae5-e799-49a4-b255-fefc61252ed0.jpeg)
+
 
 
 
