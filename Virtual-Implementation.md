@@ -13,6 +13,21 @@
 |7|Bread Board|--------|Diameter = 2cm|5|---|
 |8|Piezoes|-----------|---------|1|---|
 |9|LEDs|---------|Lamp Type|8|---|
+|10|USB cable A to B|------|-----|1|---|
+|11|Bluetooth serial module|-----|HC-05|1|---|
+|12|IR Line track follower sensor|----|----|1|----|
+|13|Resistor|----|1.0M ohm|4|---|
+|14|Piezo speaker|----|----|1|----|
+|15|Transistor|----|NPN BC337|1|---|
+|16|Resistor|----|1K ohm|1|---|
+|17|Wall adaptor power supply|----|12VDC 2A|1|----|
+|18|Voltage regulator|----|5V|1|---|
+|19|Capacitor ceramic|----|100 nF|1|----|
+|20|Electrolytic capacitor|---|1uF/50V|1|----|
+|21|Continuous rotation micro servo|----|FS90R|4|----|
+|22|Breadboard half size|----|----|1|----|
+|23|Heatsink|----|TO-220|1|----|
+|24|Jumper wires pack|----|M/M|3|----|
 
 ### NON-ELECTRICAL COMPONENTS:-
 
