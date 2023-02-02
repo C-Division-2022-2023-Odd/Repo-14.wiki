@@ -54,6 +54,8 @@
 
 ![Start (3)](https://user-images.githubusercontent.com/119618935/215833556-b0304a37-1274-409a-b228-4f92146ff701.jpg)
 ![Servo Flowchart](https://user-images.githubusercontent.com/119550033/216262053-143eb346-4726-4dfe-9f7b-22c5d3c2ef08.png)
+![Piezoe Flowchart](https://user-images.githubusercontent.com/119550033/216263145-a07912fa-78a0-4c73-935e-efcfcde43e54.png)
+
 
 
 
