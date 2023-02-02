@@ -58,7 +58,7 @@
 # **_3D Modeling:_**
 |Sl.No.| Name | Part | Part Name |
 |---|----------------------|--------------------------------------|-----------------------------|
-|1| Mithun Yadav |![WhatsApp Image 2023-02-01 at 21 46 04](https://user-images.githubusercontent.com/119618935/216116731-bd72c4cc-a9de-4c35-836a-751489677c89.jpg)| Circuits |
+|1| Mithun Yadav |![WhatsApp Image 2023-02-01 at 21 46 04](https://user-images.githubusercontent.com/119618935/216261432-0bf66bbc-e859-4115-aa01-62efd61f00e6.jpg)| Circuits |
 |2| Kamlaksh Desai |![Screenshot (7)](https://user-images.githubusercontent.com/119618935/216261173-1f7fe0b6-6d37-4366-b0dd-8e27d49c7e68.png)| Assembly |
-|3| Goli Bam |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216117001-7aa1ea25-d7fc-423c-8b18-0572efab6f9c.jpg)| Drum sticks |
-|4| Vaibhav V.D. |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216116901-10adc01a-88d0-4896-86a6-ce84c79bc66a.jpg)| Box |
+|3| Goli Bam |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216261605-0eebcd0a-c173-4f0c-a7b0-bdc852893489.jpg)| Drum sticks |
+|4| Vaibhav V.D. |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216261852-9192327d-e108-4b85-8f9a-e688282fee7b.jpg)| Box |
