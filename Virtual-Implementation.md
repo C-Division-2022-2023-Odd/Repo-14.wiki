@@ -74,7 +74,7 @@
 
 
 
-
+# **_Battery Sizing:_**
 
 
 
@@ -99,5 +99,32 @@ Therefore we will use 5A Adapter
 
 
 
+# **_Motor sizing:_**
+
+ρ= 2.7 g/cm^3
+r= 0.5 cm
+h= 20 cm
+v= πr^2h
+
+## Volume:
+v= 15.7 cm^3
+
+## Mass:
+m= v x ρ
+ = 15.7 x 2.7
+ = 42.39 g
+
+## Force:
+F= m x g
+ = 42.39 x 9.8
+ = 415.4 N
+
+## Torque:
+T= F x r
+ = 415.4 x 3
+ = 1246.2 N cm
+ = 1.246 N m
+
+Motor specification= Tower Pro SG90
 
 
