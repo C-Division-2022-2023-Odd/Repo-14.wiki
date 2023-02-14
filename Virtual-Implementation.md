@@ -71,3 +71,17 @@
 |2| Kamlaksh Desai |![Screenshot (7)](https://user-images.githubusercontent.com/119618935/216261173-1f7fe0b6-6d37-4366-b0dd-8e27d49c7e68.png)| Assembly |
 |3| Goli Bam |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216261605-0eebcd0a-c173-4f0c-a7b0-bdc852893489.jpg)| Drum sticks |
 |4| Vaibhav V.D. |![WhatsApp Image 2023-02-01 at 21 46 05](https://user-images.githubusercontent.com/119618935/216261852-9192327d-e108-4b85-8f9a-e688282fee7b.jpg)| Box |
+
+
+
+
+
+
+
+
+Sl No. | Components | Quantity | Voltage required | Current drawn
+-- | -- | -- | -- | --
+1 | Servo motor | 1 | 5V | 1400 mA
+2 | Bluetooth module | 1 | 5V | 50 mA
+3 | Arduino UNO | 1 | 5V | 80 mA
+
