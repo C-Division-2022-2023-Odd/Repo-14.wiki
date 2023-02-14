@@ -80,10 +80,10 @@
 
 
 Sl No. | Components | Quantity | Load Current| 
--- | -- | -- | -- | -
-1 | Servo motor | 4 | 650x4 mA
-2 | Bluetooth module| 1|50 mA
-3 | Arduino Mega| 1  | 50 mA
+-- | -- | -- | -- | 
+1 | Servo motor | 4 | 650x4 mA|
+2 | Bluetooth module| 1|50 mA|
+3 | Arduino Mega| 1  | 50 mA|
 
 Total Current = Current of Servo motor + Current of bluetooth Module + Current of Arduino Mega
 =2600+50+50
