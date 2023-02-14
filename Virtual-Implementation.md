@@ -79,9 +79,25 @@
 
 
 
-Sl No. | Components | Quantity | Voltage required | Current drawn
--- | -- | -- | -- | --
-1 | Servo motor | 1 | 5V | 1400 mA
-2 | Bluetooth module | 1 | 5V | 50 mA
-3 | Arduino UNO | 1 | 5V | 80 mA
+Sl No. | Components | Quantity | Load Current| 
+-- | -- | -- | -- | -
+1 | Servo motor | 4 | 650x4 mA
+2 | Bluetooth module| 1|50 mA
+3 | Arduino Mega| 1  | 50 mA
+
+Total Current = Current of Servo motor + Current of bluetooth Module + Current of Arduino Mega
+=2600+50+50
+=2700mA
+
+Total Current = 2700mA
+
+Multiply by safety factor = 2700x1.2
+Total current = 3120
+=3.12A
+
+Therefore we will use 5A Adapter
+
+
+
+
 
